@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.12.2 (2026-12-12)
+- Right after finishing or deleting a reminder, you can type a new one straight away: the Undo message moves out of the way.
+
 ## 0.12.1 (2026-12-07)
 - The Random notification now names one reminder at a time, and goes through them all before repeating.
 
