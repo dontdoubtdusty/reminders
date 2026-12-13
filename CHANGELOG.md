@@ -14,5 +14,26 @@
 ## 0.11.6 (2026-12-07)
 - Reminder notifications recover by themselves after your phone drops them, the next time you open the app or Big Juicy Suite.
 
+## 0.11.5 (2026-11-29)
+- If your saved reminders ever cannot be read, the app keeps a copy of them instead of quietly starting fresh.
+
+## 0.11.4 (2026-11-25)
+- The app tells you when it opens if notifications were turned off for it, or if one could not reach your phone.
+
+## 0.11.3 (2026-11-23)
+- Notifications stay set up when you switch back to the app, not only when you open it fresh.
+- A message tells you if notifications could not be refreshed, or if sync is signed out.
+
+## 0.11.2 (2026-11-18)
+- A new reminder buzzes even when yesterday's notification is still in the tray.
+
+## 0.11.1 (2026-11-12)
+- Opening Big Healthy Habits no longer switches off Big Tidy's notifications, and the other way round.
+
+## 0.11.0 (2026-11-07)
+- Notifications that arrive even when the app is closed: a daily digest or a random nudge in a time window, turned on in Settings.
+- A plain notification icon in the Android status bar.
+- The version number shows in the header.
+
 ## Earlier versions
-- Five things to remember, with a daily digest or random nudge notification.
+- Started as Big Nudgy Reminders and became Big Tidy: five things to remember in a big, bold list, hold to mark one done, Day/Night theme, haptic ticks, and sync across devices.
