@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.13.0 (2026-12-13)
+- When two devices change your data before they sync, the newer change still wins, but the other one is no longer lost: it is kept on the device as a spare copy you can put back from Settings (Restore it). Restoring keeps what it replaced, so it can be undone.
+- A phone whose clock runs slow no longer loses its newest changes to another device.
+
 ## 0.12.2 (2026-12-12)
 - Right after finishing or deleting a reminder, you can type a new one straight away: the Undo message moves out of the way.
 
