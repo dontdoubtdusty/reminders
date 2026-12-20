@@ -15,7 +15,7 @@ self.addEventListener('fetch',e=>{
 self.addEventListener('push',e=>{
   let p={};try{p=e.data?e.data.json():{}}catch(x){}
   const d=p.data||p.notification||p;
-  e.waitUntil(self.registration.showNotification(d.title||'Big Tidy',{body:d.body||'',tag:d.tag||undefined,renotify:!!d.tag,icon:'icon-192.png',badge:'badge.png',data:{url:'./'}}));
+  e.waitUntil(self.registration.showNotification(d.title||'Big Nudgy',{body:d.body||'',tag:d.tag||undefined,renotify:!!d.tag,icon:'icon-192.png',badge:'badge.png',data:{url:'./'}}));
 });
 self.addEventListener('notificationclick',e=>{
   e.notification.close();
