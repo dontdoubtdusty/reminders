@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.14.0 (2026-12-20)
+- Big Nudgy is yellow now, its own color in the Big apps rainbow: logo, wordmark, reminder cards, the add button, background and the home screen icon. Text on yellow is dark so it stays easy to read.
+- Ticked reminders and boxes are graphite, the same "done" color in every Big app.
+
 ## 0.13.1 (2026-12-20)
 - The app is now called Big Nudgy Reminders. Your reminders, sync and notifications carry on as before. New backup files are named big-nudgy-reminders-backup.
 
