@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.16.0 (2026-12-21)
+- A reminder can have a time: open it and fill in **Notify me at**. With notifications on, you get a notification for it at that time every day it's on your list, until it's done. The time shows on its card.
+- That notification has two buttons: **Snooze 15 min**, and **Later today** (3 hours, but not past 10 pm). Swipe it away and it comes back tomorrow at its time. Tap it to open that reminder.
+- With the daily notification set to Off, reminders with a time still notify you.
+- Saved reminders get a new empty time field. If you sync, update the app on your other devices too: an older version stops syncing until it is updated.
+
 ## 0.15.0 (2026-12-21)
 - Open a reminder and tap Mark done to finish it without holding it down.
 - Undo now stays for 10 seconds, and longer while your finger or the keyboard is on it.
