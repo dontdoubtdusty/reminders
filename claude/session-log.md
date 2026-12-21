@@ -1,7 +1,7 @@
 # Session log
 
 ## Open reminders
-- [S] Next session (owner 2026-12-20): fix the Connie findings in order of importance. Color bible rules first (root board card), rebuild, then this board's Connie cards top down. Report: `claude/playtests/2026-12-20-contrast-connie-colors.md`.
+- [S] Phone-test the Connie fixes (board, Needs testing): step 3 done and pushed 2026-12-21.
 - Phone icon: update requested 2026-12-20 but not installed; it should update the next time the app is opened.
 
 ## Sessions
@@ -13,3 +13,4 @@
 | 4 | 2026-12-20 | 0.14.0 | Contrast Connie on the color build: claude/playtests/2026-12-20-contrast-connie-colors.md, CONNIE CAN PLAY; new board (claude/board.md, Board.bat) with the findings in order. Setup file claude/playtests/a11y-setup.js. Color build 0.14.0 committed and pushed (7f2f251); phone icon update requested, not installed yet. | Next session: fix the Connie findings in order (root board card): color bible rules first, rebuild, then this board's Connie cards top down. |
 | 5 | 2026-12-21 | 0.14.1 | Connie color fixes, step 2: new palette block from the color bible with the shared two-tone focus ring (`--fr`, `--fh`, `!important`); own field glow removed. a11y-check CLEAN (was 1 focus kind at 1.11:1), close-up looked at; app-check --gate PASS. Not committed. | Owner checks the ring (board, Needs testing); then this board top down. |
 | 6 | 2026-12-21 | 0.14.1 | Leaders comparison (all five pillars, speed, coding tricks) covered this app; Catch Up App Upgrade Plan card added to its board with its lines. No app code changed. | Owner decides the rest of the plan's lines (root claude/kit/mobile/catch-up-app-upgrade-plan.md); build approved ones heaviest first after the Connie fixes. |
+| 7 | 2026-12-21 | 0.15.0 | Connie step 3 (0.15.0) committed and pushed. | Owner tests the Connie fixes card on the phone (Needs testing); then the Catch Up plan decision rounds |
