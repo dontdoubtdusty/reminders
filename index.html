@@ -125,7 +125,7 @@ nav button{font-size:12px}
 .glasses{display:grid;grid-template-columns:repeat(4,1fr);justify-items:center;gap:4px}
 .glasses button{width:48px;height:48px;display:grid;place-items:center}
 </style></head>
-<body><header class="top"><span class="tt"><svg class="logo" viewBox="0 0 32 32" width="26" height="26" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="#e0a800"/><circle cx="16" cy="16" r="12.2" fill="#fff4c2"/><circle cx="16" cy="16" r="10.6" fill="#ffd43b"/><path d="M16 6v20M6 16h20M8.6 8.6l14.8 14.8M23.4 8.6 8.6 23.4" stroke="#fff4c2" stroke-width="1.7" stroke-linecap="round"/><circle cx="16" cy="16" r="2.2" fill="#fff4c2"/></svg><span><span class="jz">Big Nudgy</span> Reminders <span class="ver">v0.14.1</span></span></span><button id="gear" class="gear" aria-label="Settings" data-a="gear"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg></button></header>
+<body><header class="top"><span class="tt"><svg class="logo" viewBox="0 0 32 32" width="26" height="26" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="#e0a800"/><circle cx="16" cy="16" r="12.2" fill="#fff4c2"/><circle cx="16" cy="16" r="10.6" fill="#ffd43b"/><path d="M16 6v20M6 16h20M8.6 8.6l14.8 14.8M23.4 8.6 8.6 23.4" stroke="#fff4c2" stroke-width="1.7" stroke-linecap="round"/><circle cx="16" cy="16" r="2.2" fill="#fff4c2"/></svg><span><span class="jz">Big Nudgy</span> Reminders <span class="ver">v0.15.0</span></span></span><button id="gear" class="gear" aria-label="Settings" data-a="gear"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg></button></header>
 <main id="app"></main><button id="fab" class="fab" data-a="add" aria-label="Add a reminder"><svg viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="#3a2c00" stroke-width="3.2" stroke-linecap="round"><path d="M12 4.5v15M4.5 12h15"/></svg></button><div id="toast" role="status" aria-live="polite"></div><div id="dlg" hidden></div>
 <script src="guard.js"></script>
 <script src="feedback.js"></script>
@@ -177,9 +177,14 @@ const full=()=>S.items.length>=MAX;
 // Capitalize the first letter of every word (the rest is left as typed), e.g. "call mom (re: taxes)" -> "Call Mom (Re: Taxes)"
 const caps=s=>s.replace(/(^|\s)([^\s\p{L}]*)(\p{L})/gu,(m,a,b,c)=>a+b+c.toUpperCase());
 
+// Short message at the bottom, with Undo when there is something to take back. It stays 10 seconds, and waits
+// while a finger or the keyboard is on it. If the action just dropped focus to the page, Undo takes it.
 function toast(msg,undo){window.Feedback&&Feedback.fromToast(msg);const el=document.getElementById('toast');
  el.innerHTML=`<span>${esc(msg)}</span>${undo?'<button data-a="undo">Undo</button>':''}`;UNDO=undo||null;el.classList.add('on');
- clearTimeout(TT);TT=setTimeout(()=>{el.classList.remove('on');UNDO=null},5000)}
+ if(undo){const a=document.activeElement;if(!a||a==document.body)el.querySelector('button').focus()}
+ toastTimer()}
+function toastTimer(){clearTimeout(TT);TT=setTimeout(()=>{const el=document.getElementById('toast');
+ if(el.matches(':hover')||el.contains(document.activeElement)){toastTimer();return}el.classList.remove('on');UNDO=null},10000)}
 
 // Backup reminder: once a week since the last backup (or "Later"), counting from first use
 const needBk=()=>S.items.length&&Date.now()-Math.max(num(S.set.lastBk),num(S.set.bkSnooze),num(S.set.since))>7*DAY_MS;
@@ -222,14 +227,17 @@ function vEdit(){const r=ED.id&&S.items.find(x=>x.id==ED.id);if(ED.id&&!r){ED=nu
  <input type="text" id="edt" maxlength="80" value="${esc(ED.t)}" placeholder="Something to remember" aria-label="Title" enterkeyhint="done" autocomplete="off">
  <div class="seg">${REP.map(([v,l])=>`<button type="button" class="${ED.rep==v?'on':''}" data-a="erep" data-v="${v}">${l}</button>`).join('')}</div>
  <div class="row"><button data-a="esave">${r?'Save':'Add'}</button><button class="g bd" data-a="eclose">Cancel</button></div>
- ${r?'<button class="x del" data-a="edel">Delete reminder</button>':''}</div>`}
+ ${r?'<div class="row"><button class="g bd" data-a="edone">Mark done</button></div><button class="x del" data-a="edel">Delete reminder</button>':''}</div>`}
 
+// Redraw. The control that had focus gets it back after the redraw (found by its id, or its data-a, data-v and data-id).
 function R(){const de=document.documentElement,th=S.set.theme||'system';de.dataset.theme=themeOf(th);dnTimer();
+ const f=document.activeElement,fk=f&&f!=document.body&&!f.closest('#toast')?(f.id?'#'+f.id:f.dataset.a?`[data-a="${f.dataset.a}"]`+(f.dataset.v!=null?`[data-v="${f.dataset.v}"]`:'')+(f.dataset.id?`[data-id="${f.dataset.id}"]`:''):''):'';
  DAY=tdy();
  document.getElementById('app').innerHTML=VIEW=='more'?vMore():vHome();
  document.getElementById('gear').classList.toggle('on',VIEW=='more');
  const fab=document.getElementById('fab');fab.hidden=VIEW!='home';fab.classList.toggle('full',full());
- const d=document.getElementById('dlg');if(ED){d.innerHTML=vEdit();d.hidden=!ED}else{d.hidden=true;d.innerHTML=''}}
+ const d=document.getElementById('dlg');if(ED){d.innerHTML=vEdit();d.hidden=!ED}else{d.hidden=true;d.innerHTML=''}
+ if(fk&&!document.body.contains(f)){const n=document.querySelector(fk);n&&n.focus()}}
 const DARK=matchMedia('(prefers-color-scheme: dark)');DARK.addEventListener?.('change',()=>S.set.theme=='system'&&R());
 // Day/Night theme: dark from 6pm to 6am, light the rest of the day. A timer flips it on the hour while the app is open.
 const isNight=()=>{const h=new Date().getHours();return h>=18||h<6};
@@ -257,6 +265,7 @@ const A={
   else{const r=S.items.find(x=>x.id==ED.id);if(r){r.t=t;if(r.rep!=ED.rep){r.rep=ED.rep;r.due=''}save()}}
   ED=null;R()},
  eclose:()=>{ED=null;R()},
+ edone:()=>{const id=ED.id;ED=null;R();done(id)},
  edel:()=>{const i=S.items.findIndex(x=>x.id==ED.id);ED=null;if(i<0){R();return}const r=S.items.splice(i,1)[0];save();R();
   toast('Deleted: '+r.t,()=>{S.items.splice(Math.min(i,S.items.length),0,r);save();R()})},
  undo:()=>{const u=UNDO;UNDO=null;document.getElementById('toast').classList.remove('on');u&&u()},

@@ -7,10 +7,10 @@ Five things to remember, and no more. It's part of the Big apps, alongside [Big 
 - Opens straight to a big, bold list of up to five things, with a big plus button to add another
 - Five slots. When they're all used, you finish or delete one before adding another. Empty slots show as dashed outlines.
 - Each reminder is just a title, listed in the order you added it. Every word is capitalized when you save it.
-- To mark one done, hold it down for a second. A bar fills the reminder while you hold (let go early and it drains back), then the phone buzzes and it pops. A one-off reminder is then gone.
+- To mark one done, hold it down for a second. A bar fills the reminder while you hold (let go early and it drains back), then the phone buzzes and it pops. You can also open it and tap **Mark done**. A one-off reminder is then gone.
 - Recurring reminders repeat weekly or monthly. Mark one done and it hides, then comes back 7 days or 1 month after the day you ticked it. While it's away it still holds its slot, and a line under the list says how many are coming back later.
 - Tap a reminder to rename it, change how it repeats (including turning a one-off into a recurring one), or delete it.
-- Undo for anything you mark done or delete, for a few seconds afterward
+- Undo for anything you mark done or delete, for 10 seconds afterward (it waits while your finger or the keyboard is on it)
 - Notifications, if you want them (**Settings > Notifications**): a **daily digest** at a time you choose, listing what's on your list, or a **random** nudge at a surprise moment inside a time window you choose, naming one reminder. The nudge goes through every reminder before repeating one, and never sends the same one twice in a row unless it's the only one due. Both are skipped when nothing is due. They work when the app is closed, need you to be signed in to sync, and on iPhone only work from the Home Screen app. On Android, if you also install other Big apps on your home screen, allow notifications for each of them (phone **Settings > Apps >** the app **> Notifications**): opening one that isn’t allowed makes Chrome switch notifications off for every Big app.
 - Light, dark and automatic themes, plus a Day/Night option that switches to dark at 6pm and back to light at 6am
 - Light haptic ticks when you save, delete, finish or toggle something, and buttons that visibly press in on every tap. Turn haptics off under **Settings > Haptics**.

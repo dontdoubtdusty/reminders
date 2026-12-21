@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.15.0 (2026-12-21)
+- Open a reminder and tap Mark done to finish it without holding it down.
+- Undo now stays for 10 seconds, and longer while your finger or the keyboard is on it.
+- With a keyboard, you stay where you were: picking how a reminder repeats keeps your place, and finishing or deleting one puts you on Undo.
+
 ## 0.14.1 (2026-12-21)
 - When you move around with a keyboard, the box around the button or field you are on is now clear in dark mode too: a light ring with a dark edge, the same in every Big app.
 

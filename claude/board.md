@@ -1,0 +1,11 @@
+# Big Nudgy Reminders board
+
+## Doing
+## Needs testing
+- **Connie fixes, 0.15.0** [Accessibility]: on the phone: open a reminder, tap **Mark done** (it finishes, Undo shows); Undo stays about 10 s and waits while your finger is on it; with a keyboard, picking Weekly keeps your place and finishing puts you on Undo.
+- **Shared focus ring, 0.14.1** [Accessibility]: check on the phone with a keyboard (or by Tab in a browser), dark mode: Add, Settings, a reminder and its tick each show a light ring with a dark edge. a11y-check CLEAN (was 1.11:1).
+## Up next
+- **Yellow "Big" faint on white** [Looks]: the wordmark's yellow Main on the light header; logos are exempt, owner decides.
+- **Accessibility from award-winning apps** [Accessibility]: after the Connie cards. Steps for this app: 1 Easier to use panel, 2 read aloud from a notification, 3 time left as a draining bar, 4 high contrast, 5 landscape, 7 overdue not by color alone, 8 gentle wording (missed), 9 vibration (done). Plan, heaviest first: GitHub root `claude/kit/mobile/accessibility-plan.md`.
+- **Catch Up App Upgrade Plan** [Upgrade]: the owner approves or rejects each line, then the approved ones get built heaviest first. Lines for this app: shared L1 S1 S2 T1 T2 T3; own L2 time on a reminder with snooze, S13 more repeats, S14 add by typing a phrase, S15 voice add. Plan and decisions: GitHub root `claude/kit/mobile/catch-up-app-upgrade-plan.md`. Remove this card when the plan is archived.
+## Ideas
