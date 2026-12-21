@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.14.1 (2026-12-21)
+- When you move around with a keyboard, the box around the button or field you are on is now clear in dark mode too: a light ring with a dark edge, the same in every Big app.
+
 ## 0.14.0 (2026-12-20)
 - Big Nudgy is yellow now, its own color in the Big apps rainbow: logo, wordmark, reminder cards, the add button, background and the home screen icon. Text on yellow is dark so it stays easy to read.
 - Ticked reminders and boxes are graphite, the same "done" color in every Big app.
