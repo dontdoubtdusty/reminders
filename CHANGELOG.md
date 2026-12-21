@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.17.0 (2026-12-21)
+- Reminders you mark **Done** on the Big Juicy Suite's Home card show up done here too, even if Big Nudgy was already open in the background. Before, an open Big Nudgy could save its older list over them.
+
 ## 0.16.0 (2026-12-21)
 - A reminder can have a time: open it and fill in **Notify me at**. With notifications on, you get a notification for it at that time every day it's on your list, until it's done. The time shows on its card.
 - That notification has two buttons: **Snooze 15 min**, and **Later today** (3 hours, but not past 10 pm). Swipe it away and it comes back tomorrow at its time. Tap it to open that reminder.

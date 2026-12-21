@@ -1,6 +1,7 @@
 # Session log
 
 ## Open reminders
+- [S] Phone-test Times and snooze, 0.16.0 (board, Needs testing); update the app on every synced device (data v1).
 - [S] Phone-test the Connie fixes (board, Needs testing): step 3 done and pushed 2026-12-21.
 - Phone icon: update requested 2026-12-20 but not installed; it should update the next time the app is opened.
 
@@ -14,3 +15,4 @@
 | 5 | 2026-12-21 | 0.14.1 | Connie color fixes, step 2: new palette block from the color bible with the shared two-tone focus ring (`--fr`, `--fh`, `!important`); own field glow removed. a11y-check CLEAN (was 1 focus kind at 1.11:1), close-up looked at; app-check --gate PASS. Not committed. | Owner checks the ring (board, Needs testing); then this board top down. |
 | 6 | 2026-12-21 | 0.14.1 | Leaders comparison (all five pillars, speed, coding tricks) covered this app; Catch Up App Upgrade Plan card added to its board with its lines. No app code changed. | Owner decides the rest of the plan's lines (root claude/kit/mobile/catch-up-app-upgrade-plan.md); build approved ones heaviest first after the Connie fixes. |
 | 7 | 2026-12-21 | 0.15.0 | Connie step 3 (0.15.0) committed and pushed. | Owner tests the Connie fixes card on the phone (Needs testing); then the Catch Up plan decision rounds |
+| 8 | 2026-12-21 | 0.16.0 | 0.16.0 Catch Up L2: optional time on a reminder, notified daily at that time until done, Snooze 15 min and Later today buttons (sw.js calls notify-functions snooze); data v1. Check claude/check-time.js 13/13, app-check PASS. Committed and pushed (0b392c9), live. | Owner phone-tests Times and snooze (Needs testing); update the app on every synced device. |

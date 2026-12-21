@@ -126,7 +126,7 @@ nav button{font-size:12px}
 .glasses{display:grid;grid-template-columns:repeat(4,1fr);justify-items:center;gap:4px}
 .glasses button{width:48px;height:48px;display:grid;place-items:center}
 </style></head>
-<body><header class="top"><span class="tt"><svg class="logo" viewBox="0 0 32 32" width="26" height="26" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="#e0a800"/><circle cx="16" cy="16" r="12.2" fill="#fff4c2"/><circle cx="16" cy="16" r="10.6" fill="#ffd43b"/><path d="M16 6v20M6 16h20M8.6 8.6l14.8 14.8M23.4 8.6 8.6 23.4" stroke="#fff4c2" stroke-width="1.7" stroke-linecap="round"/><circle cx="16" cy="16" r="2.2" fill="#fff4c2"/></svg><span><span class="jz">Big Nudgy</span> Reminders <span class="ver">v0.16.0</span></span></span><button id="gear" class="gear" aria-label="Settings" data-a="gear"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg></button></header>
+<body><header class="top"><span class="tt"><svg class="logo" viewBox="0 0 32 32" width="26" height="26" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="#e0a800"/><circle cx="16" cy="16" r="12.2" fill="#fff4c2"/><circle cx="16" cy="16" r="10.6" fill="#ffd43b"/><path d="M16 6v20M6 16h20M8.6 8.6l14.8 14.8M23.4 8.6 8.6 23.4" stroke="#fff4c2" stroke-width="1.7" stroke-linecap="round"/><circle cx="16" cy="16" r="2.2" fill="#fff4c2"/></svg><span><span class="jz">Big Nudgy</span> Reminders <span class="ver">v0.17.0</span></span></span><button id="gear" class="gear" aria-label="Settings" data-a="gear"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg></button></header>
 <main id="app"></main><button id="fab" class="fab" data-a="add" aria-label="Add a reminder"><svg viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="#3a2c00" stroke-width="3.2" stroke-linecap="round"><path d="M12 4.5v15M4.5 12h15"/></svg></button><div id="toast" role="status" aria-live="polite"></div><div id="dlg" hidden></div>
 <script src="guard.js"></script>
 <script src="feedback.js"></script>
@@ -161,7 +161,8 @@ function migrate(){if(!S||typeof S!='object')S=seed();if(!Array.isArray(S.items)
 // A save that can't be read is copied to <key>-unreadable before the app starts fresh, so the next save can't wipe it out
 function keepUnreadable(k){try{const t=localStorage.getItem(k);if(t!=null)localStorage.setItem(k+'-unreadable',t)}catch(e){}}
 function load(){try{S=JSON.parse(localStorage.getItem(LS)??localStorage.getItem(OLD_LS))}catch(e){keepUnreadable(localStorage.getItem(LS)!=null?LS:OLD_LS)}migrate()}
-function save(){try{const t=JSON.stringify(S);localStorage.setItem(LS,t);SVFAIL=0;keepStore();window.CloudSync&&CloudSync.saved(t);window.Push&&Push.publish()}catch(e){window.Guard&&Guard.note('save failed: '+(e&&e.name||e));if(!SVFAIL){SVFAIL=1;setTimeout(()=>toast('Couldn’t save on this device. Download a backup in Settings.'),0)}}}
+let SEEN=null;   // the saved text this window last wrote or read (see outsideChange)
+function save(){try{const t=JSON.stringify(S);localStorage.setItem(LS,t);SEEN=t;SVFAIL=0;keepStore();window.CloudSync&&CloudSync.saved(t);window.Push&&Push.publish()}catch(e){window.Guard&&Guard.note('save failed: '+(e&&e.name||e));if(!SVFAIL){SVFAIL=1;setTimeout(()=>toast('Couldn’t save on this device. Download a backup in Settings.'),0)}}}
 
 // =====================================================================
 // 2. HELPERS
@@ -341,7 +342,14 @@ document.getElementById('dlg').addEventListener('click',e=>{if(e.target.id=='dlg
 if('serviceWorker' in navigator&&location.protocol.startsWith('http'))addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));
 // Ask the browser to keep this site's storage once there is data to keep (guard.js); a first visit only reads the status
 let KEPT=0;const keepStore=()=>{if(!KEPT&&window.Guard){KEPT=1;Guard.keep()}};
-load();try{if(localStorage.getItem(LS)!=null)keepStore();else window.Guard&&Guard.check()}catch(e){}R();
+load();try{SEEN=localStorage.getItem(LS);if(SEEN!=null)keepStore();else window.Guard&&Guard.check()}catch(e){}R();
+// Another window changed the saved reminders (a Done on a Big Juicy Suite card, or this app open twice): load them,
+// instead of writing this window's older copy over them at the next save. Then hand them to sync and the push schedule.
+function outsideChange(){let t=null;try{t=localStorage.getItem(LS)}catch(e){}if(t==null||t===SEEN)return;
+ let d;try{d=JSON.parse(t)}catch(e){return}if(!d||typeof d!='object'||Array.isArray(d))return;
+ S=d;migrate();SEEN=t;R();window.CloudSync&&CloudSync.saved(t);window.Push&&Push.publish()}
+addEventListener('storage',e=>{if(e.key===LS)outsideChange()});
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)outsideChange()});
 // Recurring reminders come back at midnight, so redraw when the day changes or the app is reopened
 document.addEventListener('visibilitychange',()=>{if(!document.hidden&&!ED&&DAY!=tdy())R()});
 setInterval(()=>{if(!ED&&DAY!=tdy()&&!document.activeElement?.matches('input'))R()},60000);
