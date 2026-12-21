@@ -4,7 +4,6 @@
 ## Needs testing
 - **Done from the Suite, 0.17.0** [Catch Up M7]: live 2026-12-21. On the phone: leave Big Nudgy open, mark a reminder Done on the Suite's Home card, come back: it's done here and stays done after you edit another one. Check: `node suite/claude/check-quick.js <GitHub folder> <empty folder>` (the Nudgy lines).
 - **Times and snooze, 0.16.0** [Upgrade, plan L2]: server deployed and app pushed 2026-12-21. On the phone: give a reminder a time a few minutes ahead; the notification comes at that time with **Snooze 15 min** and **Later today**; tap Snooze and it comes back 15 minutes later; tap the notification itself and that reminder opens. Swipe one away and check it comes again the next day. Sync: update the app on every device (data version 1).
-- **Connie fixes, 0.15.0** [Accessibility]: on the phone: open a reminder, tap **Mark done** (it finishes, Undo shows); Undo stays about 10 s and waits while your finger is on it; with a keyboard, picking Weekly keeps your place and finishing puts you on Undo.
 - **Shared focus ring, 0.14.1** [Accessibility]: check on the phone with a keyboard (or by Tab in a browser), dark mode: Add, Settings, a reminder and its tick each show a light ring with a dark edge. a11y-check CLEAN (was 1.11:1).
 ## Up next
 - **Yellow "Big" faint on white** [Looks]: the wordmark's yellow Main on the light header; logos are exempt, owner decides.
