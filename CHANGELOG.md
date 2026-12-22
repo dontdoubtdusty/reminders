@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.19.2 (2026-12-22)
+- Snooze on a notification gives up after 10 seconds if the server doesn't answer and shows the reminder again, instead of possibly waiting forever on a bad signal.
+
 ## 0.19.1 (2026-12-22)
 - A backup file that turns out to be broken no longer replaces your data: the restore stops with a message and everything stays as it was.
 

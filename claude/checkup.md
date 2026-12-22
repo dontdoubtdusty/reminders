@@ -28,8 +28,8 @@ Speed measured on the PC in headless Edge with the app's seed data, not a phone 
 
 ## Open list
 1. Warm load avg 66 to 121 ms and worst 147 to 319 ms since 0.11.6. Still fast; one bench run, so re-measure next time before reading anything into it.
-2. The Snooze POST in `sw.js` has no timeout; a hung request only delays the "Couldn't snooze" fallback (low).
 (Fixed 2026-12-22 in 0.19.1: a broken backup no longer replaces the data (check: suite/claude/check-bad-backup.js).)
+(Fixed 2026-12-22 in 0.19.2: the Snooze POST gives up after 10 s and shows the reminder again (check: suite/claude/check-snooze-timeout.js, fails on 0.19.1).)
 
 ## Log
 | Date | Version | Parts | Fixed | Worst finding |
