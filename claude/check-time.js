@@ -46,7 +46,8 @@ const edge = cp.spawn(EDGE, ["--headless=new", "--remote-debugging-port=9345", "
   await go();
   const m = await ev(`JSON.parse(localStorage.getItem('tidy-v1')||'null')`);
   const st = await ev(`({v:S.v, at:S.items[0].at, t:S.items[0].t})`);
-  ok("old data migrates to version 1 with no time", st.v === 1 && st.at === "" && st.t === "Old One", st);
+  // Version 1 added the time; later versions (2: more repeats) keep it
+  ok("old data migrates to the latest version with no time", st.v >= 1 && st.at === "" && st.t === "Old One", st);
 
   // 2. Add a reminder with a time
   await ev(`A.add()`); await sleep(200);

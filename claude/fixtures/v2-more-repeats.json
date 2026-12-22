@@ -1,0 +1,52 @@
+{
+ "tidy-v1": {
+  "v": 2,
+  "items": [
+   {
+    "id": "n1",
+    "t": "Water Plants",
+    "rep": "days",
+    "n": 3,
+    "due": "",
+    "at": ""
+   },
+   {
+    "id": "n2",
+    "t": "Trash Out",
+    "rep": "wdays",
+    "wd": [
+     1,
+     4
+    ],
+    "due": "2026-12-24",
+    "at": "19:00"
+   },
+   {
+    "id": "n3",
+    "t": "Vitamins",
+    "rep": "day",
+    "due": "",
+    "at": "08:00"
+   },
+   {
+    "id": "n4",
+    "t": "Call Mom",
+    "rep": "week",
+    "due": "",
+    "at": ""
+   },
+   {
+    "id": "n5",
+    "t": "Pay Rent",
+    "rep": "month",
+    "due": "2027-01-01",
+    "at": ""
+   }
+  ],
+  "set": {
+   "theme": "system",
+   "since": 1766246400000,
+   "lastBk": 1766246400000
+  }
+ }
+}

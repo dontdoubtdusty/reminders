@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.19.0 (2026-12-21)
+- Opens faster on a weak signal: if the internet hasn't answered within 1.5 seconds, the app opens from the copy saved on your phone (it used to wait as long as the signal took). A newer version still shows up the next time it loads.
+- Opens to your last screen at once: the app shows how its start screen looked last time while it loads, then the real one replaces it. On a weak signal Big Minty's screen filled in at 1.6 seconds instead of 3.1.
+- **More repeats**: besides Once, Weekly and Monthly, a reminder can be **Daily**, **Every few days** (2 to 60) or **Some days** (pick the weekdays, like Mon and Thu). Done says when it's back: "Back tomorrow", "Back in 3 days", "Back on Thursday".
+
+## 0.18.0 (2026-12-21)
+- Long-press the Big Nudgy icon on your phone for an **Add reminder** shortcut: it opens with a new reminder ready to type.
+
 ## 0.17.0 (2026-12-21)
 - Reminders you mark **Done** on the Big Juicy Suite's Home card show up done here too, even if Big Nudgy was already open in the background. Before, an open Big Nudgy could save its older list over them.
 

@@ -125,9 +125,11 @@ nav button{font-size:12px}
 .ext,.rt .go{width:48px;height:48px}
 .glasses{display:grid;grid-template-columns:repeat(4,1fr);justify-items:center;gap:4px}
 .glasses button{width:48px;height:48px;display:grid;place-items:center}
+.seg.rep{flex-wrap:wrap}.seg.rep button{flex:1 1 30%;min-height:48px}.seg.wdays{flex-wrap:wrap}.seg.wdays button{flex:0 0 48px;min-height:48px;padding:0}#en{width:80px}
 </style></head>
-<body><header class="top"><span class="tt"><svg class="logo" viewBox="0 0 32 32" width="26" height="26" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="#e0a800"/><circle cx="16" cy="16" r="12.2" fill="#fff4c2"/><circle cx="16" cy="16" r="10.6" fill="#ffd43b"/><path d="M16 6v20M6 16h20M8.6 8.6l14.8 14.8M23.4 8.6 8.6 23.4" stroke="#fff4c2" stroke-width="1.7" stroke-linecap="round"/><circle cx="16" cy="16" r="2.2" fill="#fff4c2"/></svg><span><span class="jz">Big Nudgy</span> Reminders <span class="ver">v0.17.0</span></span></span><button id="gear" class="gear" aria-label="Settings" data-a="gear"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg></button></header>
+<body><header class="top"><span class="tt"><svg class="logo" viewBox="0 0 32 32" width="26" height="26" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="#e0a800"/><circle cx="16" cy="16" r="12.2" fill="#fff4c2"/><circle cx="16" cy="16" r="10.6" fill="#ffd43b"/><path d="M16 6v20M6 16h20M8.6 8.6l14.8 14.8M23.4 8.6 8.6 23.4" stroke="#fff4c2" stroke-width="1.7" stroke-linecap="round"/><circle cx="16" cy="16" r="2.2" fill="#fff4c2"/></svg><span><span class="jz">Big Nudgy</span> Reminders <span class="ver">v0.19.0</span></span></span><button id="gear" class="gear" aria-label="Settings" data-a="gear"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg></button></header>
 <main id="app"></main><button id="fab" class="fab" data-a="add" aria-label="Add a reminder"><svg viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="#3a2c00" stroke-width="3.2" stroke-linecap="round"><path d="M12 4.5v15M4.5 12h15"/></svg></button><div id="toast" role="status" aria-live="polite"></div><div id="dlg" hidden></div>
+<script>/* Shows the start screen as it looked last time at once, before the app's code has loaded (saved by Guard.snap); the app's first draw replaces it */(function(){try{var q=JSON.parse(localStorage.getItem('tidy-v1-snap')),d=document.documentElement,v=document.querySelector('.ver');if(q&&v&&q.v==v.textContent){if(q.t)d.dataset.theme=q.t;if(q.s)d.setAttribute('style',q.s);document.body.className=q.b||'';for(var i in q.h){var n=document.getElementById(i);if(n)n.innerHTML=q.h[i]}}}catch(e){}})()</script>
 <script src="guard.js"></script>
 <script src="feedback.js"></script>
 <script src="sync.js"></script>
@@ -138,7 +140,8 @@ nav button{font-size:12px}
 // Everything lives in one object, saved to localStorage under LS.
 // S = {v, items:[{id, t, rep, due}], set:{theme, since, lastBk, bkSnooze}}
 //   t:   the reminder's title
-//   rep: '' (once), 'week' or 'month'
+//   rep: '' (once), 'day', 'days' (every n days), 'wdays' (on the weekdays in wd), 'week' or 'month'
+//   n:   for 'days', how many days (2-60). wd: for 'wdays', the weekdays [0 Sunday .. 6 Saturday] (data version 2)
 //   due: for a recurring reminder that's been done, the date (YYYY-MM-DD) it comes back. Until then it is hidden,
 //        but it still holds one of the five slots.
 //   at:  a time of day ('HH:MM') to be notified, or '' for none (data version 1). A reminder with a time is sent
@@ -147,10 +150,13 @@ nav button{font-size:12px}
 const LS='tidy-v1';                        // localStorage key (don't change: it holds your reminders)
 const OLD_LS='nudgy-v1';                   // where reminders were kept when the app was called Big Nudgy
 const MAX=5, DAY_MS=864e5;
-const REP=[['','Once'],['week','Weekly'],['month','Monthly']];
+const REP=[['','Once'],['day','Daily'],['week','Weekly'],['month','Monthly'],['days','Every few days'],['wdays','Some days']];
 // Add a function here when the data shape changes; its index+1 is the version
 const MIGRATIONS=[
- s=>{for(const r of s.items)if(r&&typeof r.at!='string')r.at=''}   // 1: optional time on a reminder
+ s=>{for(const r of s.items)if(r&&typeof r.at!='string')r.at=''},   // 1: optional time on a reminder
+ // 2: more repeats (Catch Up S13): an unknown repeat becomes Once; 'days' gets n, 'wdays' gets wd
+ s=>{for(const r of s.items){if(!r)continue;if(!REP.some(x=>x[0]==(r.rep||'')))r.rep='';if(r.rep=='days')r.n=Math.max(2,Math.min(60,Math.round(+r.n||3)));
+  if(r.rep=='wdays'){r.wd=Array.isArray(r.wd)?[...new Set(r.wd.map(Number).filter(w=>Number.isInteger(w)&&w>=0&&w<=6))].sort():[];if(!r.wd.length)r.rep='week'}}}
 ];
 let S=null, VIEW='home', ED=null, UNDO=null, TT=0, SVFAIL=0, DAY='';
 
@@ -177,9 +183,16 @@ const parse=s=>{const[y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d)};
 const addDays=(s,n)=>{const d=parse(s);d.setDate(d.getDate()+n);return iso(d)};
 // One month later, on the same day when it exists (Jan 31 becomes Feb 28 or 29)
 const addMonth=s=>{const d=parse(s),day=d.getDate();d.setDate(1);d.setMonth(d.getMonth()+1);d.setDate(Math.min(day,new Date(d.getFullYear(),d.getMonth()+1,0).getDate()));return iso(d)};
-const nextDue=r=>r.rep=='week'?addDays(tdy(),7):addMonth(tdy());
+// The day a repeating reminder comes back after it is done today
+const WDN=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'],WDO=[1,2,3,4,5,6,0];
+function nextDue(r){const t=tdy();if(r.rep=='day')return addDays(t,1);if(r.rep=='days')return addDays(t,Math.max(2,num(r.n)||3));
+ if(r.rep=='wdays'){const w=Array.isArray(r.wd)&&r.wd.length?r.wd:[parse(t).getDay()];for(let i=1;i<=7;i++){const d=addDays(t,i);if(w.includes(parse(d).getDay()))return d}}
+ return r.rep=='week'?addDays(t,7):addMonth(t)}
+// "Back tomorrow", "back in 3 days", "back on Thursday", "back in a week"
+const backWhen=(r,due)=>{const n=Math.round((parse(due)-parse(tdy()))/DAY_MS);return n==1?'tomorrow':r.rep=='week'?'in a week':r.rep=='month'?'in a month':r.rep=='wdays'&&n<7?'on '+parse(due).toLocaleDateString([],{weekday:'long'}):'in '+n+' days'};
 const shown=r=>!r.due||r.due<=tdy();
-const repName=v=>(REP.find(x=>x[0]==v)||REP[0])[1];
+// What a repeat is called on its tile: Daily, Every 3 days, Mon, Thu
+const repName=r=>r.rep=='days'?'Every '+(num(r.n)||3)+' days':r.rep=='wdays'?WDO.filter(w=>(r.wd||[]).includes(w)).map(w=>WDN[w]).join(', '):(REP.find(x=>x[0]==r.rep)||REP[0])[1];
 // A 'HH:MM' time the way this phone shows times, e.g. "5:00 PM"
 const clock=hm=>{const[h,m]=String(hm).split(':').map(Number);return new Date(2000,0,1,h,m).toLocaleTimeString([],{hour:'numeric',minute:'2-digit'})};
 const full=()=>S.items.length>=MAX;
@@ -204,7 +217,7 @@ const markBk=()=>{S.set.lastBk=Date.now();save();R()};
 // =====================================================================
 function vHome(){
  const vis=S.items.filter(shown),wait=S.items.length-vis.length,open=MAX-S.items.length;
- const tiles=vis.map((r,i)=>`<div class="it c${i}" data-id="${esc(r.id)}"><span class="hb" aria-hidden="true"></span><button class="ck" aria-label="Hold to mark ${esc(r.t)} done"></button><button class="rt" data-a="edit" data-id="${esc(r.id)}">${esc(r.t)}</button>${r.at?`<span class="tag">${clock(r.at)}</span>`:''}${r.rep?`<span class="tag">${repName(r.rep)}</span>`:''}</div>`).join('');
+ const tiles=vis.map((r,i)=>`<div class="it c${i}" data-id="${esc(r.id)}"><span class="hb" aria-hidden="true"></span><button class="ck" aria-label="Hold to mark ${esc(r.t)} done"></button><button class="rt" data-a="edit" data-id="${esc(r.id)}">${esc(r.t)}</button>${r.at?`<span class="tag">${clock(r.at)}</span>`:''}${r.rep?`<span class="tag">${repName(r)}</span>`:''}</div>`).join('');
  const slots=Array.from({length:open},(_,i)=>`<button class="slot" data-a="add" aria-label="Add a reminder">${i==0&&!vis.length?'Tap + to add something':''}</button>`).join('');
  const hint=vis.length&&!S.set.held?`<p class="mu note">Hold a reminder for a second to mark it done</p>`:'';
  const note=hint+(wait?`<p class="mu note">${wait} recurring ${wait>1?'reminders are':'reminder is'} coming back later</p>`:open?'':`<p class="mu note">All five slots are full</p>`);
@@ -234,7 +247,9 @@ function vMore(){
 function vEdit(){const r=ED.id&&S.items.find(x=>x.id==ED.id);if(ED.id&&!r){ED=null;return ''}
  return `<div class="card" role="dialog" aria-modal="true" aria-label="${r?'Edit reminder':'New reminder'}"><h2>${r?'Edit reminder':'New reminder'}</h2>
  <input type="text" id="edt" maxlength="80" value="${esc(ED.t)}" placeholder="Something to remember" aria-label="Title" enterkeyhint="done" autocomplete="off">
- <div class="seg">${REP.map(([v,l])=>`<button type="button" class="${ED.rep==v?'on':''}" data-a="erep" data-v="${v}">${l}</button>`).join('')}</div>
+ <div class="seg rep">${REP.map(([v,l])=>`<button type="button" class="${ED.rep==v?'on':''}" aria-pressed="${ED.rep==v}" data-a="erep" data-v="${v}">${l}</button>`).join('')}</div>
+ ${ED.rep=='days'?`<div class="row tmr"><label for="en" class="mu">Every</label><input type="number" id="en" min="2" max="60" step="1" inputmode="numeric" value="${esc(ED.n)}"><span class="mu">days</span></div>`:''}
+ ${ED.rep=='wdays'?`<div class="seg wdays" role="group" aria-label="Days">${WDO.map(w=>`<button type="button" class="${ED.wd.includes(w)?'on':''}" aria-pressed="${ED.wd.includes(w)}" data-a="ewd" data-v="${w}">${WDN[w].slice(0,2)}</button>`).join('')}</div>`:''}
  <div class="row tmr"><label for="etm" class="mu">Notify me at</label><input type="time" id="etm" value="${esc(ED.at)}">${ED.at?'<button type="button" class="g bd" data-a="enotime">No time</button>':''}</div>
  <p class="mu" style="margin:4px 0 10px">${ED.at?'A notification at this time every day it’s on your list, until it’s done. It has Snooze and Later today buttons.':'Optional. Leave it empty for no notification of its own.'}${ED.at&&!(window.Push&&Push.enabled())?' <b>Notifications are off on this device:</b> turn them on in Settings.':''}</p>
  <div class="row"><button data-a="esave">${r?'Save':'Add'}</button><button class="g bd" data-a="eclose">Cancel</button></div>
@@ -248,7 +263,9 @@ function R(){const de=document.documentElement,th=S.set.theme||'system';de.datas
  document.getElementById('gear').classList.toggle('on',VIEW=='more');
  const fab=document.getElementById('fab');fab.hidden=VIEW!='home';fab.classList.toggle('full',full());
  const d=document.getElementById('dlg');if(ED){d.innerHTML=vEdit();d.hidden=!ED}else{d.hidden=true;d.innerHTML=''}
- if(fk&&!document.body.contains(f)){const n=document.querySelector(fk);n&&n.focus()}}
+ if(fk&&!document.body.contains(f)){const n=document.querySelector(fk);n&&n.focus()}
+ // Snapshot of Home, shown at once on the next open (guard.js)
+ window.Guard&&Guard.snap&&Guard.snap(LS,['app'],()=>VIEW=='home'&&!ED)}
 const DARK=matchMedia('(prefers-color-scheme: dark)');DARK.addEventListener?.('change',()=>S.set.theme=='system'&&R());
 // Day/Night theme: dark from 6pm to 6am, light the rest of the day. A timer flips it on the hour while the app is open.
 const isNight=()=>{const h=new Date().getHours();return h>=18||h<6};
@@ -260,24 +277,27 @@ document.addEventListener('visibilitychange',()=>{if(!document.hidden&&S&&S.set.
 // 4. ACTIONS
 // =====================================================================
 // Copies what is typed in the edit sheet into ED, so a redraw of the sheet keeps it
-function keepED(){const t=document.getElementById('edt'),a=document.getElementById('etm');if(t)ED.t=t.value;if(a)ED.at=/^\d\d:\d\d$/.test(a.value)?a.value:''}
+function keepED(){const t=document.getElementById('edt'),a=document.getElementById('etm'),n=document.getElementById('en');if(t)ED.t=t.value;if(a)ED.at=/^\d\d:\d\d$/.test(a.value)?a.value:'';if(n)ED.n=Math.max(2,Math.min(60,Math.round(+n.value||3)))}
 
 function done(id){const i=S.items.findIndex(x=>x.id==id);if(i<0)return;const r=S.items[i];
  if(r.rep){const prev=r.due;r.due=nextDue(r);save();R();
-  toast(`Done. Back ${r.rep=='week'?'in a week':'in a month'}.`,()=>{r.due=prev;save();R()})}
+  toast(`Done. Back ${backWhen(r,r.due)}.`,()=>{r.due=prev;save();R()})}
  else{S.items.splice(i,1);save();R();
   toast('Done: '+r.t,()=>{S.items.splice(Math.min(i,S.items.length),0,r);save();R()})}}
 
 const A={
  gear:()=>{VIEW=VIEW=='more'?'home':'more';ED=null;R();scrollTo(0,0)},
- add:()=>{if(full()){toast('All five slots are full. Finish one first.');return}ED={id:null,t:'',rep:'',at:''};R();document.getElementById('edt')?.focus()},
- edit:d=>{const r=S.items.find(x=>x.id==d.id);if(!r)return;ED={id:r.id,t:r.t,rep:r.rep||'',at:r.at||''};R();const e=document.getElementById('edt');if(e)e.focus()},
- erep:d=>{keepED();ED.rep=d.v;R()},
+ add:()=>{if(full()){toast('All five slots are full. Finish one first.');return}ED={id:null,t:'',rep:'',at:'',n:3,wd:[]};R();document.getElementById('edt')?.focus()},
+ edit:d=>{const r=S.items.find(x=>x.id==d.id);if(!r)return;ED={id:r.id,t:r.t,rep:r.rep||'',at:r.at||'',n:num(r.n)||3,wd:Array.isArray(r.wd)?[...r.wd]:[]};R();const e=document.getElementById('edt');if(e)e.focus()},
+ erep:d=>{keepED();ED.rep=d.v;if(d.v=='wdays'&&!ED.wd.length)ED.wd=[parse(tdy()).getDay()];R()},
+ ewd:d=>{keepED();const w=+d.v,on=new Set(ED.wd);if(on.has(w)){if(on.size==1){toast('Pick at least one day');return}on.delete(w)}else on.add(w);ED.wd=[...on].sort();R()},
  enotime:()=>{keepED();ED.at='';R();document.getElementById('etm')?.focus()},
  esave:()=>{keepED();const t=caps(ED.t.trim());
   if(!t){document.getElementById('edt').focus();return}
-  if(!ED.id){if(!full())S.items.push({id:uid(),t,rep:ED.rep,due:'',at:ED.at});save()}
-  else{const r=S.items.find(x=>x.id==ED.id);if(r){r.t=t;r.at=ED.at;if(r.rep!=ED.rep){r.rep=ED.rep;r.due=''}save()}}
+  // The repeat with its own setting: n for every few days, wd for some days; other repeats carry neither
+  const rp=x=>{x.rep=ED.rep;delete x.n;delete x.wd;if(ED.rep=='days')x.n=ED.n;if(ED.rep=='wdays')x.wd=[...ED.wd];return x};
+  if(!ED.id){if(!full())S.items.push(rp({id:uid(),t,rep:'',due:'',at:ED.at}));save()}
+  else{const r=S.items.find(x=>x.id==ED.id);if(r){const was=repName(r)+r.rep;r.t=t;r.at=ED.at;rp(r);if(repName(r)+r.rep!=was)r.due='';save()}}
   ED=null;R()},
  eclose:()=>{ED=null;R()},
  edone:()=>{const id=ED.id;ED=null;R();done(id)},
@@ -364,4 +384,8 @@ window.Push&&Push.init({app:'reminders',name:'Nudgy',render:()=>{if(VIEW=='more'
 function openFromNote(id){if(!id||!S.items.some(x=>x.id==id))return;VIEW='home';A.edit({id})}
 if(/^#r=/.test(location.hash)){const id=decodeURIComponent(location.hash.slice(3));history.replaceState(null,'',location.pathname+location.search);openFromNote(id)}
 navigator.serviceWorker?.addEventListener('message',e=>{if(e.data&&e.data.open)openFromNote(e.data.open)});
+// Home screen shortcut (long-press the icon, manifest "shortcuts"): ./#go=add opens Add reminder. Read when the app starts
+// and when it is already open (Android then only changes the hash). The hash is cleared so a reload opens normally.
+function goLink(){if(location.hash!='#go=add')return;history.replaceState(null,'',location.pathname+location.search);VIEW='home';A.add()}
+goLink();addEventListener('hashchange',goLink);
 </script></body></html>
