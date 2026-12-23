@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.19.3 (2026-12-23)
+- The app's fonts now come with it instead of from Google, so it looks the same with no connection.
+
 ## 0.19.2 (2026-12-22)
 - Snooze on a notification gives up after 10 seconds if the server doesn't answer and shows the reminder again, instead of possibly waiting forever on a bad signal.
 
