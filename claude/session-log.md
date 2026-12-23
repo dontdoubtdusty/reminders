@@ -3,7 +3,6 @@
 ## Open reminders
 - [S] Phone-test More repeats, 0.19.0 (board, Needs testing); update the app on every synced device (data v2).
 - [S] Phone-test Times and snooze, 0.16.0 (board, Needs testing); update the app on every synced device (data v1).
-- [S] Phone-test the Connie fixes (board, Needs testing): step 3 done and pushed 2026-12-21.
 - Phone icon: update requested 2026-12-20 but not installed; it should update the next time the app is opened.
 
 ## Sessions
@@ -18,3 +17,4 @@
 | 7 | 2026-12-21 | 0.15.0 | Connie step 3 (0.15.0) committed and pushed. | Owner tests the Connie fixes card on the phone (Needs testing); then the Catch Up plan decision rounds |
 | 8 | 2026-12-21 | 0.16.0 | 0.16.0 Catch Up L2: optional time on a reminder, notified daily at that time until done, Snooze 15 min and Later today buttons (sw.js calls notify-functions snooze); data v1. Check claude/check-time.js 13/13, app-check PASS. Committed and pushed (0b392c9), live. | Owner phone-tests Times and snooze (Needs testing); update the app on every synced device. |
 | 9 | 2026-12-21 | 0.19.0 | 0.19.0 live: daily, every few days and some-days repeats, weak-signal opening, snapshot (Catch Up S1, S2, S13). | Test on the phone (board's Needs testing card); then the next plan or a rest. |
+| 10 | 2026-12-22 | 0.19.2 | Test scripts that start Edge now delete the throwaway browser profile on exit, with retries (leftovers had filled C:). Ran after the change: pass, nothing left behind. Pushed (e7c4655); no app change. | Nothing from this. |
