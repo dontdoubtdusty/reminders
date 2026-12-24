@@ -1,8 +1,7 @@
 # Session log
 
 ## Open reminders
-- [S] Phone-test More repeats, 0.19.0 (board, Needs testing); update the app on every synced device (data v2).
-- [S] Phone-test Times and snooze, 0.16.0 (board, Needs testing); update the app on every synced device (data v1).
+- [S] Test sync on two devices (board, Needs testing). The other phone checks passed (owner, 2026-12-24).
 - Phone icon: update requested 2026-12-20 but not installed; it should update the next time the app is opened.
 
 ## Sessions
